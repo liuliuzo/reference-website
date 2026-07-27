@@ -1,0 +1,12 @@
+let config = {
+        isInputChange: false,
+        site_id: "7a9205c55e604b97a17fb1cc1fefea87",
+        site_name: "兵贵（苏州）智能科技有限公司",
+        user_id: "bgssai123456",
+        insertTrackLogUrl: "https://admin.bgssai.com/bgssai/insertTrackLog"
+      }
+    
+window.addEventListener('DOMContentLoaded', function() {insertTrackLog()});function insertTrackLog() {let trackLogPostData = {site_id: config.site_id,site_name: config.site_name,user_id: config.user_id,page_url: window.location.href};trackLog('POST', config.insertTrackLogUrl, trackLogPostData, function(result) {if (result.success) {}
+})}function trackLog(method, url, data, callback) {var xhr = new XMLHttpRequest();xhr.open(method, url, true);xhr.onload = function() {if (xhr.status >= 200 && xhr.status < 300) {callback(JSON.parse(xhr.responseText))} else {callback("Request failed. Returned status of" + xhr.status)}};
+if (method == 'POST') {xhr.setRequestHeader('Content-Type', 'application/json');xhr.send(JSON.stringify(data))} else {xhr.send(null)}
+};
