@@ -1,0 +1,122 @@
+[
+  {
+    "id": 3427,
+    "slug": "geo-ai-seo",
+    "link": "https://www.bgssai.com/geo-ai-seo/",
+    "title": "GEO优化(AI SEO)",
+    "date": "2026-02-27T12:49:45",
+    "modified": "2026-02-27T12:50:30",
+    "text_chars": 0,
+    "file": "3427-geo-ai-seo.json"
+  },
+  {
+    "id": 3090,
+    "slug": "influencer-marketing",
+    "link": "https://www.bgssai.com/influencer-marketing/",
+    "title": "网红营销",
+    "date": "2024-10-15T22:27:40",
+    "modified": "2025-12-24T12:01:30",
+    "text_chars": 430,
+    "file": "3090-influencer-marketing.json"
+  },
+  {
+    "id": 2614,
+    "slug": "news",
+    "link": "https://www.bgssai.com/news/",
+    "title": "新闻中心",
+    "date": "2024-06-27T14:16:49",
+    "modified": "2026-01-22T20:09:57",
+    "text_chars": 4973,
+    "file": "2614-news.json"
+  },
+  {
+    "id": 2682,
+    "slug": "global-marketing-calendar",
+    "link": "https://www.bgssai.com/global-marketing-calendar/",
+    "title": "国际营销日历",
+    "date": "2024-06-27T12:59:26",
+    "modified": "2025-12-14T18:50:11",
+    "text_chars": 1824,
+    "file": "2682-global-marketing-calendar.json"
+  },
+  {
+    "id": 2214,
+    "slug": "partners",
+    "link": "https://www.bgssai.com/partners/",
+    "title": "渠道合作",
+    "date": "2024-06-06T12:43:31",
+    "modified": "2026-04-01T13:46:11",
+    "text_chars": 1170,
+    "file": "2214-partners.json"
+  },
+  {
+    "id": 1292,
+    "slug": "terms-of-service",
+    "link": "https://www.bgssai.com/terms-of-service/",
+    "title": "服务条款",
+    "date": "2024-04-21T20:52:00",
+    "modified": "2025-12-14T19:32:01",
+    "text_chars": 31078,
+    "file": "1292-terms-of-service.json"
+  },
+  {
+    "id": 36,
+    "slug": "about-us",
+    "link": "https://www.bgssai.com/about-us/",
+    "title": "关于我们",
+    "date": "2024-01-15T10:27:04",
+    "modified": "2025-12-24T12:33:59",
+    "text_chars": 531,
+    "file": "36-about-us.json"
+  },
+  {
+    "id": 31,
+    "slug": "home",
+    "link": "https://www.bgssai.com/",
+    "title": "主页",
+    "date": "2024-01-15T10:26:53",
+    "modified": "2025-12-24T11:28:01",
+    "text_chars": 1599,
+    "file": "31-home.json"
+  },
+  {
+    "id": 34,
+    "slug": "contact-us",
+    "link": "https://www.bgssai.com/contact-us/",
+    "title": "联系我们",
+    "date": "2024-01-15T10:26:32",
+    "modified": "2025-12-14T18:49:38",
+    "text_chars": 157,
+    "file": "34-contact-us.json"
+  },
+  {
+    "id": 19,
+    "slug": "solutions",
+    "link": "https://www.bgssai.com/solutions/",
+    "title": "解决方案",
+    "date": "2024-01-12T17:38:40",
+    "modified": "2026-04-01T13:43:03",
+    "text_chars": 1334,
+    "file": "19-solutions.json"
+  },
+  {
+    "id": 3,
+    "slug": "privacy-policy",
+    "link": "https://www.bgssai.com/privacy-policy/",
+    "title": "隐私政策",
+    "date": "2023-08-14T16:42:30",
+    "modified": "2025-12-14T19:16:49",
+    "text_chars": 3877,
+    "file": "3-privacy-policy.json"
+  },
+  {
+    "id": 2,
+    "slug": "services",
+    "link": "https://www.bgssai.com/services/",
+    "title": "产品服务",
+    "date": "2023-08-14T16:42:30",
+    "modified": "2026-02-27T12:46:45",
+    "text_chars": 698,
+    "file": "2-services.json"
+  }
+]
