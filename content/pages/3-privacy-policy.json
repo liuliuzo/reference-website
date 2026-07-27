@@ -1,0 +1,100 @@
+{
+  "id": 3,
+  "date": "2023-08-14T16:42:30",
+  "date_gmt": "2023-08-14T08:42:30",
+  "guid": {
+    "rendered": "/?page_id=3"
+  },
+  "modified": "2025-12-14T19:16:49",
+  "modified_gmt": "2025-12-14T11:16:49",
+  "slug": "privacy-policy",
+  "status": "publish",
+  "type": "page",
+  "link": "https://www.bgssai.com/privacy-policy/",
+  "title": {
+    "rendered": "隐私政策"
+  },
+  "content": {
+    "rendered": "\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"3\" class=\"elementor elementor-3\" data-elementor-post-type=\"page\">\n\t\t\t\t<div data-particle_enable=\"false\" data-particle-mobile-disabled=\"false\" class=\"elementor-element elementor-element-320c418f e-flex e-con-boxed e-con e-parent\" data-id=\"320c418f\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;,&quot;ekit_has_onepagescroll_dot&quot;:&quot;yes&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-5b2b872 elementor-widget elementor-widget-heading\" data-id=\"5b2b872\" data-element_type=\"widget\" data-settings=\"{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}\" data-widget_type=\"heading.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">隐私政策/Privacy Policy</h2>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div data-particle_enable=\"false\" data-particle-mobile-disabled=\"false\" class=\"elementor-element elementor-element-4bee756 e-flex e-con-boxed e-con e-parent\" data-id=\"4bee756\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;,&quot;ekit_has_onepagescroll_dot&quot;:&quot;yes&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-72e6ed4 elementor-widget elementor-widget-text-editor\" data-id=\"72e6ed4\" data-element_type=\"widget\" data-settings=\"{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div id=\"privacy-policy\" lang=\"zh\" data-lang-switch=\"\">\n<p><strong>适用范围 / Scope of this Policy</strong></p>\n<p>本隐私政策适用于昆山兵贵神速智能科技有限公司（以下简称“我们”）所提供的产品与服务，包括：</p>\n<ul>\n<li>通过 www.bgssai.com 及相关App使用的 SaaS 平台用户（以下简称“平台用户”）；</li>\n<li>通过 Facebook、Meta 平台提交表单或互动的用户（以下简称“社媒用户”）。</li>\n</ul>\n<p>This Privacy Policy applies to services provided by Kunshan Binggui Shensu Intelligent Technology Co., Ltd. (&#8220;we&#8221;, &#8220;our&#8221;), including:</p>\n<ul>\n<li>Users of our SaaS platform accessed via bgssai.com or related applications (“Platform Users”);</li>\n<li>Users who interact with us via Facebook or Meta platforms, such as through form submissions (“Normal Users”).</li>\n</ul>\n<h2>我们收集的信息 / What We Collect</h2>\n<ul>\n<li>基础身份信息，如姓名、邮箱、手机号、公司信息等；</li>\n<li>账号信息与使用行为（登录时间、操作记录、表单填写、浏览行为等）；</li>\n<li>位置及设备信息（仅在获得授权的情况下）；</li>\n<li>Facebook 表单中提交的字段，如姓名、联系方式、所在国家、服务需求等。</li>\n</ul>\n<ul>\n<li>Basic identity information, such as name, email, phone number, company affiliation;</li>\n<li>Account and usage data (login time, operations, form input, browsing behavior);</li>\n<li>Device and location data (only if authorized);</li>\n<li>Information submitted through Facebook forms, such as name, contact details, country, and service needs.</li>\n</ul>\n<h2>信息使用目的 / How We Use Your Information</h2>\n<ul>\n<li>向您提供平台核心功能、客户支持和个性化服务；</li>\n<li>用于内部运营，如产品优化、安全防护、合规分析；</li>\n<li>基于授权进行营销通知、再营销（如通过 Facebook 广告）；</li>\n<li>符合法律法规或用户同意的其他用途。</li>\n</ul>\n<ul>\n<li>To provide you with platform core features, customer support, and personalized services;</li>\n<li>For internal operations, such as analytics, product improvement, and security;</li>\n<li>With consent, for marketing communications and remarketing (e.g., via Facebook Ads);</li>\n<li>Other purposes required by law or explicitly authorized by you.</li>\n</ul>\n<h2>Cookie 与第三方追踪 / Cookies &amp; Third-Party Tracking</h2>\n<p>我们使用 Cookie 及第三方工具（如 Facebook Pixel）来优化服务和广告效果。您可以在浏览器中设置限制或删除 Cookie。</p>\n<p>We use cookies and third-party tools (e.g., Facebook Pixel) to improve service delivery and marketing performance. You can manage or delete cookies via your browser settings.</p>\n<h2>信息存储与跨境传输 / Data Storage and Transfer</h2>\n<p>我们在中国大陆存储和处理所有收集的信息。如您位于境外，您的数据将被传输到中国，并按照行业安全标准（如ISO 27001）加以保护。</p>\n<p>All data is stored and processed in mainland China. If you are located outside of China, your data will be transferred to China and protected with security measures (e.g., ISO 27001 compliance).</p>\n<h2>用户权利 / Your Rights</h2>\n<p><strong>平台用户（中国大陆）：</strong> 您有权访问、更正、删除您的个人信息，撤回授权，或注销账户。可通过账户设置或联系客服操作。</p>\n<p><strong>社媒用户（如适用 CCPA 或 GDPR）：</strong> 您有权请求访问、更正或删除我们持有的个人信息，有权拒绝其被“出售”或用于定向广告，可请求数据副本，并可基于合法权益反对处理。</p>\n<p><strong>Platform Users (China):</strong> You have the right to access, correct, delete your data, withdraw consent, or close your account via settings or by contacting us.</p>\n<p><strong>Normal Users (e.g., under CCPA or GDPR):</strong> You may request access, correction or deletion of your personal information, opt-out of sale or sharing for advertising, request a portable copy, and object to processing based on legitimate interest.</p>\n<h2>是否共享或出售信息 / Do We Share or Sell Your Info?</h2>\n<p>我们不会将您的信息出售给第三方。但为广告分析、营销自动化，我们可能会与第三方（如 Facebook）共享表单信息，用于广告归因、再营销或客户匹配。</p>\n<p>We do not sell your personal data. However, we may share form information with partners (e.g., Facebook) for advertising attribution, remarketing, or audience targeting, in line with your consent.</p>\n<h2>拒绝数据使用选项 / Opt-Out Choices</h2>\n<p>如您不希望我们将信息用于广告定向，可联系我们申请“拒绝销售或分享我的信息”。</p>\n<p>If you prefer not to have your data used for advertising purposes, please contact us to submit a &#8220;Do Not Sell or Share My Personal Information&#8221; request.</p>\n<h2>政策更新 / Changes to This Policy</h2>\n<p>我们会不定期更新本隐私政策。重大变更将通过官网或App通知。更新后继续使用即表示您接受新版条款。</p>\n<p>We may update this policy periodically. Major changes will be announced via our website or app. Continued use after updates means you agree to the new terms.</p>\n<h2>联系我们 / Contact Us</h2>\n<p>如有任何隐私问题、权利申请或反馈，请通过以下方式联系我们：</p>\n<p>If you have any questions, requests or concerns about privacy, contact us at:</p>\n<ul>\n<li>Email: <a href=\"mailto:marketing@bgssai.com\">marketing@bgssai.com</a></li>\n<li>Website: <a href=\"https://www.bgssai.com\" target=\"_blank\" rel=\"noopener\">www.bgssai.com</a></li>\n</ul>\n<h2>表单提交提示 / Submission Notice</h2>\n<p><strong>提交即表示您已阅读并同意我们的隐私政策。</strong></p>\n<p><strong>By submitting this form, you confirm you have read and agreed to our Privacy Policy.</strong></p>\n</div>\n<p><script>\n// 简单语言切换示例（可扩展为自动检测）\nfunction switchLang(to) {\n  const container = document.querySelector('[data-lang-switch]');\n  container.setAttribute('lang', to);\n  container.style.direction = to === 'en' ? 'ltr' : 'ltr';\n}\n</script></p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t",
+    "protected": false
+  },
+  "excerpt": {
+    "rendered": "<p>隐私政策/Privacy Policy 适用范围 / Scope of this Policy 本隐私政策适用于昆山兵贵神速智能科技有限公司（以下简称“我们”）所提供的产品与服务，包括： 通过 www.bgssai.com 及相关App使用的 SaaS 平台用户（以下简称“平台用户”）； 通过 Facebook、Meta 平台提交表单或互动的用户（以下简称“社媒用户”）。 This Privacy Policy applies to services provided by</p>\n",
+    "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "elementor_theme",
+  "meta": {
+    "footnotes": ""
+  },
+  "class_list": [
+    "post-3",
+    "page",
+    "type-page",
+    "status-publish",
+    "hentry"
+  ],
+  "_links": {
+    "self": [
+      {
+        "href": "https://www.bgssai.com/wp-json/wp/v2/pages/3",
+        "targetHints": {
+          "allow": [
+            "GET"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://www.bgssai.com/wp-json/wp/v2/pages"
+      }
+    ],
+    "about": [
+      {
+        "href": "https://www.bgssai.com/wp-json/wp/v2/types/page"
+      }
+    ],
+    "author": [
+      {
+        "embeddable": true,
+        "href": "https://www.bgssai.com/wp-json/wp/v2/users/1"
+      }
+    ],
+    "replies": [
+      {
+        "embeddable": true,
+        "href": "https://www.bgssai.com/wp-json/wp/v2/comments?post=3"
+      }
+    ],
+    "version-history": [
+      {
+        "count": 22,
+        "href": "https://www.bgssai.com/wp-json/wp/v2/pages/3/revisions"
+      }
+    ],
+    "predecessor-version": [
+      {
+        "id": 3324,
+        "href": "https://www.bgssai.com/wp-json/wp/v2/pages/3/revisions/3324"
+      }
+    ],
+    "wp:attachment": [
+      {
+        "href": "https://www.bgssai.com/wp-json/wp/v2/media?parent=3"
+      }
+    ],
+    "curies": [
+      {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+      }
+    ]
+  }
+}
